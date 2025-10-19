@@ -1,0 +1,5 @@
+body { font-family: 'Inter', system-ui, Arial, sans-serif; background:#fff; color:#0b0b3b; }
+.navbar { background: #0b0b7a !important; }
+.card.bg-primary { background: #0b0b7a !important; }
+.btn-primary { background: #0b0b7a; border: none; }
+.rounded-4 { border-radius: 1rem; }
